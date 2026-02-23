@@ -6,3 +6,6 @@ Route::get('/', function () {
     return view('home/home');
 });
 
+Route::get('/home2', function () {
+    return view('home/home2');
+});
