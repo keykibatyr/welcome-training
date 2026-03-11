@@ -21,12 +21,12 @@
 
 <section class="h-[85vh] bg-gray-200/75 flex flex-col items-center gap-20">
 <div class="max-w-2xl mx-auto px-6 py-4 text-center pt-16 ">
-    <p class="text-xl md:text-2xl font-semibold text-gray-900 leading-relaxed italic">
+    <p class="text-xl md:text-2xl font-semibold text-gray-900 leading-relaxed italic js-typograf">
       Рады видеть тебя среди людей, которые умеют не только работать, но и шутить — даже над дедлайнами.
 Вы успешно прошли все этапы отбора, да, мы видели ваши старания, и теперь — вы часть большой команды, которая объединяет инженеров, аналитиков, управленцев и просто хороших людей.
     </p>
 
-    <p class="mt-6 text-gray-700 leading-relaxed">
+    <p class="mt-6 text-gray-700 leading-relaxed js-typograf">
 Этот Welcome Book — ваш навигатор по компании: расскажет, как здесь все устроено, где искать ответы и почему у нас принято улыбаться даже если горят дедлайны.
     </p>
   </div>
@@ -45,7 +45,7 @@
         {{-- Our Mission --}}
         <div class="bg-sky-50 p-6 rounded-lg mb-6">
           <h3 class="text-xl font-semibold text-sky-700 mb-3">О компании</h3>
-          <p class="text-gray-700">
+          <p class="text-gray-700 js-typograf">
           В 2024 году КМГ Инжиниринг отметил 10 лет — возраст солидный, но мы все
           еще энергичны, любопытны и охотно пробуем новое. Мы гордимся тем, 
           что у нас работают те, кто был у истоков компании, и те, кто только начинает
@@ -196,7 +196,7 @@
     </span>
     <div class="flex flex-col flex-1 gap-0">
       <h4 class="text-xl font-medium text-slate-700"> Важное о компании </h4>
-      <p class="text-sm text-slate-500">"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor </p>
+      <p class="text-sm text-slate-500">Рабочий график, про деньги и бонусы, соц поддержка, рабочее место, сервис, дресс код</p>
     </div>
   </li>
   </a>
@@ -207,7 +207,7 @@
     </span>
     <div class="flex flex-col flex-1 gap-0">
       <h4 class="text-xl font-medium text-slate-700">  Корпоративная культура </h4>
-      <p class="text-sm text-slate-500">"Lorem ipsum dolor sit amet, consectet magna aliqua. Ut enim ad minim veniam</p>
+      <p class="text-sm text-slate-500">Обращение к коллегам, глоссарий, этикет, конфиденциальность, праздники, дни рождении</p>
     </div>
   </li>
 </a>
@@ -218,7 +218,7 @@
     </span>
     <div class="flex flex-col flex-1 gap-0">
       <h4 class="text-xl font-medium text-slate-700"> Информация о ресурсах и инструментах</h4>
-      <p class="text-sm text-slate-500">"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt </p>
+      <p class="text-sm text-slate-500">Платформа ЕКС, связь и оргтехника, библеоткеа, парковка, доступ в офис </p>
     </div>
   </li>
   </a>
@@ -229,7 +229,7 @@
     </span>
     <div class="flex flex-col flex-1 gap-0">
       <h4 class="text-xl font-medium text-slate-700"> Кофе, плюшки и прочие радости </h4>
-      <p class="text-sm text-slate-500">"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididux</p>
+      <p class="text-sm text-slate-500">Инфо про кофе рум</p>
     </div>
   </li>
   </a>
@@ -240,8 +240,7 @@
     </span>
     <div class="flex flex-col flex-1 gap-0">
       <h4 class="text-xl font-medium text-slate-700"> Твой первый рабочий день </h4>
-      <p class="text-sm text-slate-500">"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
-        ncididunt </p>
+      <p class="text-sm text-slate-500">Введение в рутину</p>
     </div>
   </li>
   </a>
@@ -252,7 +251,7 @@
     </span>
     <div class="flex flex-col flex-1 gap-0">
       <h4 class="text-xl font-medium text-slate-700"> Сылки на инфо-ресурсы </h4>
-      <p class="text-sm text-slate-500">"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et</p>
+      <p class="text-sm text-slate-500"></p>
     </div>
   </li>
   </a>
@@ -262,7 +261,7 @@
 </section>
 
 
-<section id="important" class="min-h-[120vh] flex flex-col items-center justify-center bg-neutral-50">
+<section id="important" class="min-h-screen  flex flex-col items-center justify-center bg-neutral-50">
 
 <div class= "flex flex-col items-center justify-center w-1/2 mb-15 pb-15">
 <h2 class="text-3xl font-bold text-sky-700 mt-15">Важное о компании</h2>
@@ -285,7 +284,7 @@
   </h2>
   <div id="accordion-card-body-1" class="border border-t-0 border-b-0 border-default rounded-none max-h-0 overflow-hidden transition-all duration-700" aria-labelledby="accordion-card-heading-1">
     <div class="p-4 md:p-5">
-      <p class="mb-2 text-body">Наш день начинается в 08:00 и заканчивается в 17:30.
+      <p class="mb-2 text-body js-typograf">Наш день начинается в 08:00 и заканчивается в 17:30.
         Звучит строго, но поверь — к этому ритму быстро привыкаешь.
         Перерыв на обед с 12:00 до 13:30</p>
       <p class="text-body">Некоторые считают, что самые сильные корпоративные связи завязываются как раз в очереди к микроволновке — и, возможно, они правы.</p>
@@ -299,7 +298,7 @@
   </h2>
   <div id="accordion-card-body-2" class="border border-t-0 border-b-0 border-default rounded-none max-h-0 overflow-hidden transition-all duration-700" aria-labelledby="accordion-card-heading-2">
     <div class="p-4 md:p-5">
-      <p class="mb-2 text-body">Сразу к приятному - помимо оклада у нас есть ещё много всего интересного.
+      <p class="mb-2 text-body js-typograf">Сразу к приятному - помимо оклада у нас есть ещё много всего интересного.
         Система вознаграждения в КМГИ, помимо должностного оклада, включает ряд стимулирующих выплат:
       </p>
          <ul class="ps-5 text-body list-disc">
@@ -310,7 +309,7 @@
         <li class="text-fg-brand ">Доплаты до 30% от оклада за наставничество и внутреннее тренерство.</li>
         <li class="text-fg-brand ">Пособие к отпуску: материальная помощь в размере 2-х окладов для полноценного отдыха.</li>
       </ul>
-      <p class="mb-2 text-body"> <b>Примечание:</b> для сотрудников, перешедших из группы компаний АО НК «КазМунайГаз» или сектора аутстаффинга, выплата доступна через 6 месяцев работы, а для новых работников — через 12 месяцев.
+      <p class="mb-2 text-body js-typograf"> <b>Примечание:</b> для сотрудников, перешедших из группы компаний АО НК «КазМунайГаз» или сектора аутстаффинга, выплата доступна через 6 месяцев работы, а для новых работников — через 12 месяцев.
 Заработная плата выплачивается своевременно, не позднее первой декады следующего месяца.
       </p>
       
@@ -324,7 +323,7 @@
   </h2>
   <div id="accordion-card-body-3" class="border border-t-0 border-b-0 border-default rounded-none max-h-0 overflow-hidden transition-all duration-700" aria-labelledby="accordion-card-heading-3">
     <div class="p-4 md:p-5">
-      <p class="mb-2 text-body"><b>Берегите себя и своих близких!</b> Мы за движение, здоровье и хорошее настроение поэтому для поддержания физической формы предусмотрено возмещение расходов на фитнес в размере до 220 000 тенге в год 
+      <p class="mb-2 text-body js-typograf"><b>Берегите себя и своих близких!</b> Мы за движение, здоровье и хорошее настроение поэтому для поддержания физической формы предусмотрено возмещение расходов на фитнес в размере до 220 000 тенге в год 
       (при наличии подтверждающих документов – договор, фискальный чек, выписка с банка об оплате).</p>
       <p class="mb-2 text-body">Дополнительные социальные гарантии:</p>
       <ul class="ps-5 text-body list-disc">
@@ -344,8 +343,8 @@
   </h2>
   <div id="accordion-card-body-5" class="border border-t-0 border-b-0 border-default rounded-none max-h-0 overflow-hidden transition-all duration-700" aria-labelledby="accordion-card-heading-5">
     <div class="p-4 md:p-5">
-        <p class="mb-2 text-body">В первый день Вам предоставят доступ к сетевым ресурсам и необходимые канцелярские товары.</p>
-      <p class="mb-2 text-body">При возникновении технических вопросов (проблемы с компьютером, почтой или доступ к сетевым ресурсам) нужно обратиться в Общий центр обслуживания АО НК Казмунайгаз:</p>
+        <p class="mb-2 text-body js-typograf">В первый день Вам предоставят доступ к сетевым ресурсам и необходимые канцелярские товары.</p>
+      <p class="mb-2 text-body js-typograf">При возникновении технических вопросов (проблемы с компьютером, почтой или доступ к сетевым ресурсам) нужно обратиться в Общий центр обслуживания АО НК Казмунайгаз:</p>
       <ul class="ps-5 text-body list-disc">
         <li>Внутренний номер: 1444.</li>
         <li>С сотового телефона: 8-800-080-1444.</li>
@@ -362,8 +361,8 @@
   </h2>
   <div id="accordion-card-body-6" class="border border-t-0 border-b-0 border-default rounded-none max-h-0 overflow-hidden transition-all duration-700" aria-labelledby="accordion-card-heading-6">
     <div class="p-4 md:p-5">
-      <p class="mb-2 text-body">Наш дресс-код: одет, опрятен, чертовски хорош!</p>
-      <p class="mb-2 text-body">Мы придерживаемся стиля «Business Casual», который сочетает в себе профессионализм и удобство.
+      <p class="mb-2 text-body js-typograf">Наш дресс-код: одет, опрятен, чертовски хорош!</p>
+      <p class="mb-2 text-body js-typograf">Мы придерживаемся стиля «Business Casual», который сочетает в себе профессионализм и удобство.
       Мы не гоняемся за строгими пиджаками и не требуем галстуков в радиусе 10 метров, но рабочий вид должен вызывать доверие.</p>
       <ul class="ps-5 text-body list-disc">
         <li>Аккуратный, чистый и собранный образ всегда работает лучше любых брендов.</li>
@@ -394,7 +393,7 @@
 
 <!-- accordion number 2  -->
 
-<section id="corp_culture" class="min-h-[120vh] flex flex-col items-center justify-center bg-gray-200/75">
+<section id="corp_culture" class="min-h-screen  flex flex-col items-center justify-center bg-gray-200/75">
 
 <div class= "flex flex-col items-center justify-center w-1/2 mb-15 pb-15">
 <h2 class="text-3xl font-bold text-sky-700 mt-15">Корпоративная культура</h2>
@@ -417,7 +416,7 @@
   </h2>
   <div id="accordion-card-body-7" class="border border-t-0 border-b-0 border-default rounded-none max-h-0 overflow-hidden transition-all duration-700" aria-labelledby="accordion-card-heading-7">
     <div class="p-4 md:p-5">
-      <p class="mb-2 text-body">Первое правило адаптации: не бойтесь спрашивать.
+      <p class="mb-2 text-body js-typograf">Первое правило адаптации: не бойтесь спрашивать.
         Второе — не бойтесь шутить, если шутка дружелюбная.
         В КМГ Инжиниринг принято общаться уважительно, помогать коллегам и сохранять здравый смысл даже в моменты высокой активности.</p>
       <p class="text-body">Краткий глоссарий для новичка:</p>
@@ -441,7 +440,7 @@
   </h2>
   <div id="accordion-card-body-8" class="border border-t-0 border-b-0 border-default rounded-none max-h-0 overflow-hidden transition-all duration-700" aria-labelledby="accordion-card-heading-8">
     <div class="p-4 md:p-5">
-      <p class="mb-2 text-body">Компания уважает Ваше право на самовыражение, однако просит соблюдать правила при упоминании ТОО «КМГ Инжиниринг» в публичном поле:</p>
+      <p class="mb-2 text-body js-typograf">Компания уважает Ваше право на самовыражение, однако просит соблюдать правила при упоминании ТОО «КМГ Инжиниринг» в публичном поле:</p>
        <ul class="ps-5 text-body list-disc">
         <li class="text-fg-brand hover:underline">Избегайте публикации контента, который может негативно отразиться на репутации компании.</li>
         <li class="text-fg-brand hover:underline">Не вступайте в полемику по профессиональным вопросам от лица компании.</li>
@@ -457,7 +456,7 @@
   </h2>
   <div id="accordion-card-body-9" class="border border-t-0 border-b-0 border-default rounded-none max-h-0 overflow-hidden transition-all duration-700" aria-labelledby="accordion-card-heading-9">
     <div class="p-4 md:p-5">
-      <p class="mb-2 text-body">Мы строго соблюдаем правила сохранения служебной и коммерческой тайны. Раскрытие данных третьим лицам без согласия недропользователей или собственников информации запрещено.</p>
+      <p class="mb-2 text-body js-typograf">Мы строго соблюдаем правила сохранения служебной и коммерческой тайны. Раскрытие данных третьим лицам без согласия недропользователей или собственников информации запрещено.</p>
     </div>
   </div>
     <h2 id="accordion-card-heading-10" class="mt-4">
@@ -468,10 +467,10 @@
   </h2>
   <div id="accordion-card-body-10" class="border border-t-0 border-b-0 border-default rounded-none max-h-0 overflow-hidden transition-all duration-700" aria-labelledby="accordion-card-heading-10">
     <div class="p-4 md:p-5">
-      <p class="mb-2 text-body">Мы отмечаем профессиональные и государственные праздники, юбилейные даты компании. 
+      <p class="mb-2 text-body js-typograf">Мы отмечаем профессиональные и государственные праздники, юбилейные даты компании. 
 Наурыз мейрамы, Новый год, День нефтяников, День геолога, День работников науки, День цифровизации и другие — это не просто даты, а события, где можно увидеть коллег в неформальной обстановке.</p>
-      <p class="mb-2 text-body">Посмотреть фото и видео с прошедших мероприятий можно по ссылке:</p>
-      <p class="mb-2 text-body font-bold">У нас активно развиваются сообщества по интересам:</p>
+      <p class="mb-2 text-body js-typograf">Посмотреть фото и видео с прошедших мероприятий можно по ссылке:</p>
+      <p class="mb-2 text-body font-bold js-typograf">У нас активно развиваются сообщества по интересам:</p>
        <ul class="ps-5 text-body list-none">
         <li class="text-fg-brand "><b>Отцовский клуб </b> – мужское сообщество для личностного и профессионального развития.</li>
         <li class="text-fg-brand "><b>Women’s Space</b> – программа для женщин компании, которое направленно на реализацию ценностей гендерного равенства и развитие в STEM-компетенциях.</li>
@@ -488,7 +487,7 @@
   </h2>
   <div id="accordion-card-body-11" class="border border-t-0 border-b-0 border-default rounded-none max-h-0 overflow-hidden transition-all duration-700" aria-labelledby="accordion-card-heading-11">
     <div class="p-4 md:p-5">
-      <p class="mb-2 text-body">Мы радостью поздравляем с днем рождения работников, каджое утро нам ЕКС извещает о таких днях, и каждый работник может оставить свои пожелания инменнинику.  
+      <p class="mb-2 text-body js-typograf">Мы радостью поздравляем с днем рождения работников, каджое утро нам ЕКС извещает о таких днях, и каждый работник может оставить свои пожелания инменнинику.  
       Юбилейные даты (50, 55, 60 лет) отмечаются в торжественной обстановке с вручением поздравительного адреса от Генерального директора.</p>
     </div>
   </div>
@@ -505,7 +504,7 @@
 </section>
 
 
-<section id="information" class="min-h-[120vh] flex flex-col items-center justify-center bg-neutral-50">
+<section id="information" class="min-h-screen  flex flex-col items-center justify-center bg-neutral-50">
 
 <div class= "flex flex-col items-center justify-center w-1/2 mb-15 pb-15">
 <h2 class="text-3xl font-bold text-sky-700 mt-15">Информация о ресурсах и инструментах</h2>
@@ -528,8 +527,8 @@
   </h2>
   <div id="accordion-card-body-12" class="border border-t-0 border-b-0 border-default rounded-none max-h-0 overflow-hidden transition-all duration-700" aria-labelledby="accordion-card-heading-12">
     <div class="p-4 md:p-5">
-      <p class="mb-2 text-body">Ваш основной коммуникационный инструмент. Здесь Вы найдете ленту новостей, базу знаний, контакты любого коллеги и корпоративный чат. Рекомендуем посмотреть ознакомительное видео по ссылке: (Видео Старшинаевой НУЖНА ССЫЛКА)</p>
-       <p class="mb-2 text-body">Там же можно общаться с любым сотрудником по видеозвонку и через личные сообщения используя «Чат». Также на платформе можно посмотреть профиль любого коллеги и его контакты, почту, мобильный телефон, рабочий телефон, должность. </p>
+      <p class="mb-2 text-body js-typograf">Ваш основной коммуникационный инструмент. Здесь Вы найдете ленту новостей, базу знаний, контакты любого коллеги и корпоративный чат. Рекомендуем посмотреть ознакомительное видео по ссылке: (Видео Старшинаевой НУЖНА ССЫЛКА)</p>
+       <p class="mb-2 text-body js-typograf">Там же можно общаться с любым сотрудником по видеозвонку и через личные сообщения используя «Чат». Также на платформе можно посмотреть профиль любого коллеги и его контакты, почту, мобильный телефон, рабочий телефон, должность. </p>
     </div>
   </div>
   <h2 id="accordion-card-heading-13" class="mt-4">
@@ -555,7 +554,7 @@
   </h2>
   <div id="accordion-card-body-14" class="border border-t-0 border-b-0 border-default rounded-none max-h-0 overflow-hidden transition-all duration-700" aria-labelledby="accordion-card-heading-14">
     <div class="p-4 md:p-5">
-      <p class="mb-2 text-body">В компании действует корпоративная библиотека «MunaiKitap». Фонд библиотеки включает печатные и электронные издания, отраслевые журналы, научные публикации и специализированные ресурсы по ключевым направлениям деятельности компании. Также доступны оцифрованные архивные материалы
+      <p class="mb-2 text-body js-typograf">В компании действует корпоративная библиотека «MunaiKitap». Фонд библиотеки включает печатные и электронные издания, отраслевые журналы, научные публикации и специализированные ресурсы по ключевым направлениям деятельности компании. Также доступны оцифрованные архивные материалы
          филиалов КМГИ и научные базы данных. Для удобства пользователей разработано мобильное приложение. Постепенно мы пополняем нашу библиотеку.
           Если считаешь, что какая-то книга достойна места на книжной полке, учавствуй в книжных акциях «Подари библиотеке книгу» и «Bookcrossing». Для
            любителей чтения действует книжный клуб «OquLand».</p>
@@ -569,7 +568,7 @@
   </h2>
   <div id="accordion-card-body-15" class="border border-t-0 border-b-0 border-default rounded-none max-h-0 overflow-hidden transition-all duration-700" aria-labelledby="accordion-card-heading-15">
     <div class="p-4 md:p-5">
-      <p class="mb-2 text-body">Доступ в здание осуществляется по индивидуальным пропускам. По вопросам предоставления парковочных мест на территории компании необходимо обращаться в Департамент административного обеспечения.</p>
+      <p class="mb-2 text-body js-typograf">Доступ в здание осуществляется по индивидуальным пропускам. По вопросам предоставления парковочных мест на территории компании необходимо обращаться в Департамент административного обеспечения.</p>
     </div>
   </div>
 </section>
@@ -582,7 +581,7 @@
 
   <!-- Card -->
   <div class="bg-white shadow-sm rounded-xl p-6 border border-gray-100">
-    <p class="text-gray-700 leading-relaxed">
+    <p class="text-gray-700 leading-relaxed js-typograf">
             В первый день руководитель познакомит вас с командой, покажет офис и поможет разобраться в документах и системах.
         Важно пройти вводный инструктаж, обсудить задачи на испытательный срок и понять, что ожидается от вашей роли.
         Не переживайте — никто не ждет, что вы сразу все узнаешь. Вопросы — это ваш лучший инструмент в первые дни.
@@ -616,13 +615,13 @@
     Обратная связь
   </h1>
 
-    <p class="text-2xl md:text-2xl font-semibold text-gray-900 leading-relaxed italic">
+    <p class="text-2xl md:text-2xl font-semibold text-gray-900 leading-relaxed italic js-typograf">
 Спасибо, что ознакомились с Welcome book! 
 Нам важно Ваше мнение: Вы можете предложить новые разделы или дополнения через Департамент управления человеческими ресурсами (HR), чтобы сделать адаптацию новых коллег еще эффективнее.
 Мы верим: комфортная адаптация начинается с уважения, чувства юмора и готовности строить общее будущее.
     </p>
 
-<p class="mt-6 text-gray-700 leading-relaxed">
+<p class="mt-6 text-gray-700 leading-relaxed js-typograf">
     <b>И помните:</b>
 В КМГ Инжиниринг ценят профессионализм, надежность и легкий взгляд на серьезные вещи.
 Мы умеем работать с цифрами, но не забываем, что за ними — люди.
